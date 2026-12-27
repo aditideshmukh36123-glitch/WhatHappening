@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "Manrope", system-ui, -apple-system, sans-serif;
+
+  --color-bg: #151F27;
+  --color-surface: #293941;
+  --color-border: #39464C;
+  --color-accent: #B8D96A;
+  --color-text: #F1F2EC;
+  --color-text-muted: #A4B2B6;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
+    background-color: #151F27;
+    color: #F1F2EC;
+  }
+
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  button,
+  input,
+  textarea,
+  select {
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #151F27;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #39464C;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4E5F67;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

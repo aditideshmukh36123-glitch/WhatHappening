@@ -1,0 +1,6 @@
+{
+  "name": "What's Happening?",
+  "description": "A city-based editorial discovery platform where students explore hackathons, workshops, competitions, career events, and campus communities from verified organizers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
